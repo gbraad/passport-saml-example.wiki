@@ -1,4 +1,3 @@
-Welcome to the passport-saml-example wiki!
 Hi Dear
 
 I am trying on your sample passport-saml-example.
